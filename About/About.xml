@@ -3,6 +3,7 @@
   <name>Variety Matters Redux</name>
   <author>Evyatar108</author>
   <packageId>Evyatar108.VarietyMattersImprovedRedux</packageId>
+  <modVersion>1.2.1</modVersion>
   <description>Pawns get tired of eating the same thing. Every colonist has a Food Variety need that looks at the ingredients in their recent meals. A meal made from ingredients they haven't had lately counts as fresh, and a meal that repeats the last few dinners counts for little. The need drives a mood thought with 13 steps, from a barren menu at -12 to an overwhelming one at +12 by default.
 
 Cooks do their part. When a bill allows mixed ingredients, the cook reaches for ingredients they haven't used lately, so meals rotate through your freezer instead of the same three berries every time. Pawns choosing a meal lean toward the one that does their variety the most good.
@@ -26,4 +27,7 @@ Hover over the need for a pawn's recent meals, or open its details window to see
   <loadAfter>
     <li>Mlie.XNDTinyTweaks</li>
   </loadAfter>
+  <incompatibleWith>
+    <li>Evyatar108.VarietyMatters2</li>
+  </incompatibleWith>
 </ModMetaData>
