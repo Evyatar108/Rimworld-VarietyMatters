@@ -8,7 +8,8 @@ objd
 
 # Local notes
 VFVE_UX_INSPIRATION.md
-design/
+design/*
+!design/releases/
 
 .tasks-board/worktrees/
 .tasks-board/runs/
