@@ -1,6 +1,7 @@
 [11/25/2026] Version 1.2.1
-	Fixed errors while the game loads and during play when another mod adds a humanlike race that has no owning mod. Thanks to Aeside for the report and the fix (pull request 2).
+	Fixed errors while the game loads and during play when another mod adds a humanlike race that has no owning mod. Thanks to Aeside for the report and the fix (pull request 2), adapted here so that races keep the settings keys earlier versions saved.
 	The compatibility patches for Vanilla Plants Expanded + Vanilla Fishing Expanded and for Syrchalis' Coffee and Tea + Blueberries now load on RimWorld 1.6 when those mods are active.
+	The Coffee and Tea + Blueberries patch no longer gives a drink a second variety component.
 	Marked as incompatible with Variety Matters 2: use one or the other, not both.
 
 [04/17/2026]

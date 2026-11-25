@@ -13,8 +13,9 @@ AssertEqual(
 	"null-OwnerlessHumanlikeRace",
 	RaceKeyUtility.GetRaceKey(new ThingDef { defName = "OwnerlessHumanlikeRace" }));
 
+// The published build keyed a race whose mod has no name as "-<defName>"; a saved setting must keep that key.
 AssertEqual(
-	"null-NamelessOwnerRace",
+	"-NamelessOwnerRace",
 	RaceKeyUtility.GetRaceKey(new ThingDef
 	{
 		defName = "NamelessOwnerRace",
