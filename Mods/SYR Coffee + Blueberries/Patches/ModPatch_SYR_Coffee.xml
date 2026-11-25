@@ -1,10 +1,14 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Patch>
-  <Operation Class="PatchOperationAdd">
-    <xpath>Defs/ThingDef[defName="SyrTea" or defName="SyrCoffee" or defName="SyrHotChocolate" or defName="BlueberryWine"]/comps </xpath>
-    <value>
-      <li Class="VarietyMatters.CompProperties_Variety">
-      </li>
-    </value>
+  <!-- Adds the variety comp only to drinks that don't have it yet: the general patch may already have added it. -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="SyrTea" or defName="SyrCoffee" or defName="SyrHotChocolate" or defName="BlueberryWine"]/comps[not(li[@Class="VarietyMatters.CompProperties_Variety"])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="SyrTea" or defName="SyrCoffee" or defName="SyrHotChocolate" or defName="BlueberryWine"]/comps[not(li[@Class="VarietyMatters.CompProperties_Variety"])]</xpath>
+      <value>
+        <li Class="VarietyMatters.CompProperties_Variety">
+        </li>
+      </value>
+    </match>
   </Operation>
 </Patch>
