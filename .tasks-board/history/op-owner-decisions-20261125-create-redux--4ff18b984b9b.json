@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "operationId": "owner-decisions-20261125-create-redux",
+  "fingerprint": "67e058a9c381c450da523e8aad9556b69a85ac635ebf38a6a1b3a08023be6f6a",
+  "epoch": 38,
+  "caller": {
+    "host": "copilot",
+    "sessionId": "018e5e55-71fb-4b8c-9175-2ef3a775232c",
+    "deviceId": "06d37bb5b03da58b59f54e6f"
+  },
+  "entries": [
+    {
+      "id": "1fc7b8b7-3f78-4e1c-8f93-0b40048d6947",
+      "at": "2026-11-25T20:41:31.190Z",
+      "host": "copilot",
+      "sessionId": "018e5e55-71fb-4b8c-9175-2ef3a775232c",
+      "deviceId": "06d37bb5b03da58b59f54e6f",
+      "verb": "create-task",
+      "taskId": "redux-hotfix-release",
+      "outcome": "created"
+    }
+  ],
+  "effects": {
+    "changedFiles": [
+      ".tasks-board/tasks/redux-hotfix-release--03d3c94a379a.json",
+      ".tasks-board/transfer-receipts/op-owner-decisions-20261125-create-redux--7a1b6cef3a41.json"
+    ],
+    "taskRevisions": {
+      "redux-hotfix-release": "a14163d7e77388c2951a5bc2929b16affc8dfe0fb3dcb4b165d25362d4abb2ce"
+    }
+  }
+}

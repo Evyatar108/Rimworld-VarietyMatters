@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "taskKey": "768e9747-7b10-4c66-ae92-4a334c0c9572",
+  "boardId": "main",
+  "task": {
+    "id": "redux-hotfix-release",
+    "title": "Prepare the scoped Redux hotfix and check it in game",
+    "description": "Reason: Evyatar accepted this work on 2026-11-25.\nEvyatar approved one hotfix on 2026-11-25. After redux-deferred-reports reviews community PR 2 and reproduces GitHub issue 1, include the GetRaceKey crash fix, LoadFolders.xml so Mods/ compatibility patches load, and VM2 marked incompatible. Use the hub templates/RELEASE-CHECKLIST.md, audit a runtime-only package, and check the hotfix once in game on a leased copy. Evyatar approves the upload. This is the one-release exception to the hub's Variety Matters deferral, decision redux-hotfix. No upload is authorized by creating this task.",
+    "notes": [
+      {
+        "date": "2026-11-25",
+        "kind": "decision",
+        "text": "Accepted by Evyatar on 2026-11-25. Evyatar approved one hotfix on 2026-11-25. After redux-deferred-reports reviews community PR 2 and reproduces GitHub issue 1, include the GetRaceKey crash fix, LoadFolders.xml so Mods/ compatibility patches load, and VM2 marked incompatible. Use the hub templates/RELEASE-CHECKLIST.md, audit a runtime-only package, and check the hotfix once in game on a leased copy. Evyatar approves the upload. This is the one-release exception to the hub's Variety Matters deferral, decision redux-hotfix. No upload is authorized by creating this task.",
+        "by": "Evyatar",
+        "source": "Owner decisions, 2026-11-25; hub FEEDBACK.md"
+      }
+    ],
+    "stage": "backlog",
+    "lifecycle": "active",
+    "dependsOn": [
+      "redux-deferred-reports"
+    ],
+    "tags": [
+      "release",
+      "needs-game"
+    ],
+    "writablePaths": [],
+    "actions": [],
+    "lastTouchedBy": {
+      "sessionId": "018e5e55-71fb-4b8c-9175-2ef3a775232c",
+      "host": "copilot",
+      "at": "2026-11-25T20:41:31.190Z"
+    },
+    "stageEntry": {
+      "stage": "backlog",
+      "at": "2026-11-25T20:41:31.190Z",
+      "touch": {
+        "lastTouchedBy": "2026-11-25T20:41:31.190Z"
+      }
+    }
+  }
+}

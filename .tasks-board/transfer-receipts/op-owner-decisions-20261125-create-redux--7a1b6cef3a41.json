@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "kind": "local-completion",
+  "operation": "create-tasks",
+  "operationId": "owner-decisions-20261125-create-redux",
+  "fingerprint": "67e058a9c381c450da523e8aad9556b69a85ac635ebf38a6a1b3a08023be6f6a",
+  "epoch": 38,
+  "boardPath": ".tasks-board",
+  "markerToken": "0adf73d6-be72-4016-9e74-07ff38c2027b",
+  "finalImageSetDigest": "1210d63a8cf5cc9ca56758282d664ec274f6aa14fd982aee96686e382127d21b"
+}
