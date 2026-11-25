@@ -1,3 +1,8 @@
+[11/25/2026] Version 1.2.1
+	Fixed errors while the game loads and during play when another mod adds a humanlike race that has no owning mod. Thanks to Aeside for the report and the fix (pull request 2).
+	The compatibility patches for Vanilla Plants Expanded + Vanilla Fishing Expanded and for Syrchalis' Coffee and Tea + Blueberries now load on RimWorld 1.6 when those mods are active.
+	Marked as incompatible with Variety Matters 2: use one or the other, not both.
+
 [04/17/2026]
 	Fixed unit-mismatch in per-ingredient cap: caps are now computed in nutrition space (not treated as raw item counts), so simple meals with 2 meat types produce balanced distributions instead of 9+1.
 	Cook now varies the proportion of ingredients between meals (±30% jitter, sum-normalized) — successive meals get 4+6, 5+5, 6+4, etc., not deterministic identical splits.
