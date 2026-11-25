@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "taskKey": "f974d9aa-1312-4095-9441-689bfc2e6551",
+  "boardId": "main",
+  "task": {
+    "id": "redux-static-record-clear-new-game",
+    "title": "Clear the static variety record when a game starts (a new game after a load keeps the old colonists, and every save logs 'referenced but not deep-saved')",
+    "description": "Reason: lane REDUXFIX reproduced a pre-existing game-session leak outside the decided 1.2.1 hotfix scope.\nLane REDUXFIX (2026-11-25, hub evidence\\2026-11-25\\redux-pm-btm-releases\\lane-REDUXFIX-report.md, Findings 1): VarietyRecord stores diet data in static dictionaries that nothing clears when a game starts. Reproduce on a leased game copy: load a Redux save, start a new game in the same session, then save; also check loading a save with no Redux data after one with Redux data. The old colonists remain. Every save logs \"Object with load ID Thing_Human264 ... is referenced ... but is not deep-saved\" six times, pausing dev mode at each autosave. Loading that save logs 21 \"Could not resolve reference\" errors from VarietyRecord, DietTracker and EatenFoodByPawn. Play continued without exceptions.\n\nReproduced in run 6: Player-run6-hotfix-cooking.log and REDUX_FIX_3.hotfix-cooking.rws. Source: Source/VarietyRecord.cs has an empty constructor and static dietRecord, trackedPawns and pawnRecords. Investigate resetting game-owned records when a game starts and add regression coverage. FoodSourceFactory's static cache may need the same treatment; that is inferred, not checked.\n\nPre-existing in published 1.2.0 and master; not fixed by the 1.2.1 hotfix. This task grants no deploy, upload or push.",
+    "stage": "backlog",
+    "lifecycle": "active",
+    "dependsOn": [],
+    "tags": [
+      "bug",
+      "needs-game"
+    ],
+    "writablePaths": [],
+    "actions": [],
+    "lastTouchedBy": {
+      "sessionId": "018e5e55-71fb-4b8c-9175-2ef3a775232c",
+      "host": "copilot",
+      "at": "2026-11-25T23:34:43.570Z"
+    },
+    "stageEntry": {
+      "stage": "backlog",
+      "at": "2026-11-25T23:34:43.570Z",
+      "touch": {
+        "lastTouchedBy": "2026-11-25T23:34:43.570Z"
+      }
+    }
+  }
+}

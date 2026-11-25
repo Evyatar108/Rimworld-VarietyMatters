@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "operationId": "redux-pm-btm-releases-static-record-bug",
+  "fingerprint": "db5349d0d0b5099e78b4fa5b6f1d702e238a19aa1a62558f8a2ad19bc018b0d5",
+  "epoch": 40,
+  "caller": {
+    "host": "copilot",
+    "sessionId": "018e5e55-71fb-4b8c-9175-2ef3a775232c",
+    "deviceId": "06d37bb5b03da58b59f54e6f"
+  },
+  "entries": [
+    {
+      "id": "5c6ef7df-5982-4da8-ad0f-7dfd0e917a1a",
+      "at": "2026-11-25T23:34:43.570Z",
+      "host": "copilot",
+      "sessionId": "018e5e55-71fb-4b8c-9175-2ef3a775232c",
+      "deviceId": "06d37bb5b03da58b59f54e6f",
+      "verb": "create-task",
+      "taskId": "redux-static-record-clear-new-game",
+      "outcome": "created"
+    }
+  ],
+  "effects": {
+    "changedFiles": [
+      ".tasks-board/tasks/redux-static-record-clear-new-game--8315a5146000.json"
+    ],
+    "taskRevisions": {
+      "redux-static-record-clear-new-game": "27de1e39b9c5e70ffe86fd42a19cc405a6ae8c5e3fd1ee79108d9dc37a6e4e44"
+    }
+  }
+}

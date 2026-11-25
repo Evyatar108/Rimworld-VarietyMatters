@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "operationId": "redux-pm-btm-releases-package-progress",
+  "fingerprint": "28492950f517e414f08ad88cd9bb1234e53a523c703eb55ff7c69f78773f14c7",
+  "epoch": 40,
+  "caller": {
+    "host": "copilot",
+    "sessionId": "018e5e55-71fb-4b8c-9175-2ef3a775232c",
+    "deviceId": "06d37bb5b03da58b59f54e6f"
+  },
+  "entries": [
+    {
+      "id": "7cb23976-693e-40d3-a5bf-435aad779b59",
+      "at": "2026-11-25T23:34:44.093Z",
+      "host": "copilot",
+      "sessionId": "018e5e55-71fb-4b8c-9175-2ef3a775232c",
+      "deviceId": "06d37bb5b03da58b59f54e6f",
+      "verb": "update-task",
+      "taskId": "redux-release-package-clean",
+      "outcome": "updated"
+    }
+  ],
+  "effects": {
+    "changedFiles": [
+      ".tasks-board/tasks/redux-release-package-clean--be1f86000f65.json"
+    ],
+    "taskRevisions": {
+      "redux-release-package-clean": "f9ee722d45fe6e66d563c8b3bbdd66dc267b892559d9de383ef2c6b12f211dff"
+    }
+  }
+}

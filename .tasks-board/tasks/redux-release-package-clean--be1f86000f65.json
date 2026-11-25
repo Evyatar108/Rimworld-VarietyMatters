@@ -11,10 +11,18 @@
     "dependsOn": [],
     "writablePaths": [],
     "actions": [],
+    "notes": [
+      {
+        "date": "2026-11-25",
+        "kind": "progress",
+        "text": "Lane REDUXFIX (2026-11-25, hub evidence\\2026-11-25\\redux-pm-btm-releases\\lane-REDUXFIX-report.md): the 1.2.1 candidate drops both PDBs and adds LoadFolders.xml (design\\releases\\1.2.1.json on branch fix/redux-hotfix-1-6). Left: the 845x563 preview, a ModIcon.png, About\\Preview-old.png, and a stage_release.py entry for Redux (the folder was staged by hand: git archive plus the published 1.4 and 1.5 copies).",
+        "source": "Coordinator-reviewed REDUXFIX report, 2026-11-25"
+      }
+    ],
     "lastTouchedBy": {
-      "sessionId": "60abe606-5afc-4dcb-b4a8-13ad90f8650e",
+      "sessionId": "018e5e55-71fb-4b8c-9175-2ef3a775232c",
       "host": "copilot",
-      "at": "2026-10-23T07:10:12.726Z"
+      "at": "2026-11-25T23:34:44.093Z"
     }
   }
 }
