@@ -1,6 +1,6 @@
 {
- "commit": "02865a3923502a0170d8042d5cf6929e35cbfa97",
- "digest": "9a0ac783eab8b798c50f438b774eac613a92a615f7862e524c3d23df2094f98d",
+ "commit": "0294ffa7bb6614ab4c75f1aad931f3a5ef72f29d",
+ "digest": "6172cd158d93ef213c7d6e33e44e36345097af7491762ad2170f24dfbdccca3b",
  "facts": {
   "expectedWorkshopId": "3044059819",
   "inventoryMatches": [
@@ -88,7 +88,7 @@
  },
  "files": {
   "1.4/Assemblies/VarietyMatters.dll": {
-   "sha256": "223a26f614da9c8a6ae699a3ff6337585f30fe55fab2b35fcc152d1a52b19699",
+   "sha256": "4c2693395fbaae34166d2e44e9da66e81ce05fdea9801bbda9e66f92bcf2bdcc",
    "size": 89600
   },
   "1.4/Defs/Needs.xml": {
@@ -136,7 +136,7 @@
    "size": 887
   },
   "1.5/Assemblies/VarietyMatters.dll": {
-   "sha256": "223a26f614da9c8a6ae699a3ff6337585f30fe55fab2b35fcc152d1a52b19699",
+   "sha256": "4c2693395fbaae34166d2e44e9da66e81ce05fdea9801bbda9e66f92bcf2bdcc",
    "size": 89600
   },
   "1.5/Defs/Needs.xml": {
@@ -184,7 +184,7 @@
    "size": 887
   },
   "1.6/Assemblies/VarietyMatters.dll": {
-   "sha256": "223a26f614da9c8a6ae699a3ff6337585f30fe55fab2b35fcc152d1a52b19699",
+   "sha256": "4c2693395fbaae34166d2e44e9da66e81ce05fdea9801bbda9e66f92bcf2bdcc",
    "size": 89600
   },
   "1.6/Defs/Needs.xml": {
@@ -264,8 +264,8 @@
    "size": 555
   },
   "Mods/SYR Coffee + Blueberries/Patches/ModPatch_SYR_Coffee.xml": {
-   "sha256": "e8722a35bd4b982ed84c786aea04bde76c6fb428ddb6e0eaad0f563f6552935d",
-   "size": 344
+   "sha256": "a869255af0e6284da344ec367e04b652ebf2d8b297d71fb1ef33a338d201eb9b",
+   "size": 780
   },
   "Mods/Vanilla Plants + Fishing/Patches/VanillaPlants_Variety.xml": {
    "sha256": "b57189842aa001fab7b852260e94900043792252fbb615f0377f0f3ec0737bed",
@@ -274,7 +274,7 @@
  },
  "first_upload": false,
  "folder": "D:\\MyRimworldMods\\VarietyMatters-wt-reduxfix\\raw\\reduxfix\\stage\\1.2.1",
- "frozen": "2026-11-25T23:23:50+00:00",
+ "frozen": "2026-11-25T23:46:31+00:00",
  "test_report": null,
  "version": "1.2.1",
  "warnings": [
