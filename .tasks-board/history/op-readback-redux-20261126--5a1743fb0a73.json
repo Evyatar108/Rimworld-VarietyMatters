@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "operationId": "readback-redux-20261126",
+  "fingerprint": "aff88beef582ec8bc2b5ce82256dd075276085c3322d34ca596300ef4f979abf",
+  "epoch": 43,
+  "caller": {
+    "host": "copilot",
+    "sessionId": "018e5e55-71fb-4b8c-9175-2ef3a775232c",
+    "deviceId": "06d37bb5b03da58b59f54e6f"
+  },
+  "entries": [
+    {
+      "id": "5b77a1f0-a3bb-494b-80e0-7adca082ff09",
+      "at": "2026-11-26T22:00:45.281Z",
+      "host": "copilot",
+      "sessionId": "018e5e55-71fb-4b8c-9175-2ef3a775232c",
+      "deviceId": "06d37bb5b03da58b59f54e6f",
+      "verb": "mark-completed",
+      "taskId": "followup-read-back-variety-matters-redux-20261125-variety-matters-redu-d899c2",
+      "outcome": "updated"
+    }
+  ],
+  "effects": {
+    "changedFiles": [
+      ".tasks-board/tasks/followup-read-back-variety-matters-redux-2026112--5816610d3998.json"
+    ],
+    "taskRevisions": {
+      "followup-read-back-variety-matters-redux-20261125-variety-matters-redu-d899c2": "52ad3b9df9bf0b1079a3d703253ecb039b26704ae4633eb9b56da2a68a46831e"
+    }
+  }
+}
