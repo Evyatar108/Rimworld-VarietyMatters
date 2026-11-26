@@ -66,6 +66,12 @@
         "text": "2026-11-25: The hub:decide-redux-hotfix gate is decided. Ship the GetRaceKey crash fix after reviewing community PR 2, add LoadFolders.xml so Mods/ compatibility patches load, and mark VM2 incompatible. Review/reproduction work can start; redux-hotfix-release follows this task, with the release checklist, one in-game check, and upload approval by Evyatar. Other player reports remain reports until reproduced.",
         "by": "Evyatar",
         "source": "Owner decisions, 2026-11-25"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "progress",
+        "text": "Lane REDUXFIX (2026-11-25): item 1 done: PR 2 reviewed against a reproduction of issue 1 on 1.6.4871 and adopted, adapted to keep saved race keys (in 1.2.1). Item 3: VM2 already guards the same path (the reviewer compared master's April guard). Item 2 (the 1.5 'pawns stop eating' and VCE condiment reports) not reproduced: no 1.5 copy on this PC.",
+        "source": "Coordinator release closeout, 2026-11-25"
       }
     ],
     "links": [
@@ -78,13 +84,13 @@
     "lastTouchedBy": {
       "sessionId": "018e5e55-71fb-4b8c-9175-2ef3a775232c",
       "host": "copilot",
-      "at": "2026-11-25T20:40:51.121Z"
+      "at": "2026-11-26T01:13:30.642Z"
     },
     "stageEntry": {
       "stage": "backlog",
       "at": "2026-11-25T20:40:51.121Z",
       "touch": {
-        "lastTouchedBy": "2026-11-25T20:40:51.121Z"
+        "lastTouchedBy": "2026-11-26T01:13:30.642Z"
       }
     }
   }

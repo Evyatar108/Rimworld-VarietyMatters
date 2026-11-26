@@ -13,6 +13,12 @@
         "text": "Accepted by Evyatar on 2026-11-25. Evyatar approved one hotfix on 2026-11-25. After redux-deferred-reports reviews community PR 2 and reproduces GitHub issue 1, include the GetRaceKey crash fix, LoadFolders.xml so Mods/ compatibility patches load, and VM2 marked incompatible. Use the hub templates/RELEASE-CHECKLIST.md, audit a runtime-only package, and check the hotfix once in game on a leased copy. Evyatar approves the upload. This is the one-release exception to the hub's Variety Matters deferral, decision redux-hotfix. No upload is authorized by creating this task.",
         "by": "Evyatar",
         "source": "Owner decisions, 2026-11-25; hub FEEDBACK.md"
+      },
+      {
+        "date": "2026-11-25",
+        "kind": "progress",
+        "text": "1.2.1 candidate landed on master 62ac2d41 (merge of fix/redux-hotfix-1-6; ships 0294ffa), frozen design\\releases\\1.2.1.json (46 files, digest 6172cd158d93ef21, test report bound), change note design\\releases\\2026-11-25-1.2.1-changenote.txt (97bb48b). Reviewed in two rounds (RRX-01 to 03, hub evidence\\2026-11-25\\redux-pm-btm-releases\\review-REDUXFIX-ledger.md); checked on 1.6.4871. Next: Evyatar approves the upload; the VM2 pointer line goes through vm2:vm2-redux-points-to-vm2 separately; the PR 2 and issue 1 replies are his.",
+        "source": "Coordinator release closeout, 2026-11-25"
       }
     ],
     "stage": "backlog",
@@ -22,20 +28,20 @@
     ],
     "tags": [
       "release",
-      "needs-game"
+      "needs-evyatar"
     ],
     "writablePaths": [],
     "actions": [],
     "lastTouchedBy": {
       "sessionId": "018e5e55-71fb-4b8c-9175-2ef3a775232c",
       "host": "copilot",
-      "at": "2026-11-25T20:41:31.190Z"
+      "at": "2026-11-26T01:13:30.214Z"
     },
     "stageEntry": {
       "stage": "backlog",
       "at": "2026-11-25T20:41:31.190Z",
       "touch": {
-        "lastTouchedBy": "2026-11-25T20:41:31.190Z"
+        "lastTouchedBy": "2026-11-26T01:13:30.214Z"
       }
     }
   }

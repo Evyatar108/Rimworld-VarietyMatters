@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "operationId": "release-closeout-20261125-redux-hotfix-release",
+  "fingerprint": "1ce6d8587326b748f3e25f50fb89be2b5fee7ed64e661acc829376bbc974bc4a",
+  "epoch": 41,
+  "caller": {
+    "host": "copilot",
+    "sessionId": "018e5e55-71fb-4b8c-9175-2ef3a775232c",
+    "deviceId": "06d37bb5b03da58b59f54e6f"
+  },
+  "entries": [
+    {
+      "id": "06990fe1-7646-48e4-8f0e-87148dcf3867",
+      "at": "2026-11-26T01:13:30.214Z",
+      "host": "copilot",
+      "sessionId": "018e5e55-71fb-4b8c-9175-2ef3a775232c",
+      "deviceId": "06d37bb5b03da58b59f54e6f",
+      "verb": "update-task",
+      "taskId": "redux-hotfix-release",
+      "outcome": "updated"
+    }
+  ],
+  "effects": {
+    "changedFiles": [
+      ".tasks-board/tasks/redux-hotfix-release--03d3c94a379a.json"
+    ],
+    "taskRevisions": {
+      "redux-hotfix-release": "644640e20d5132fe7d793764d7fe4deacd6e9095441a98e108c7461489bf2844"
+    }
+  }
+}

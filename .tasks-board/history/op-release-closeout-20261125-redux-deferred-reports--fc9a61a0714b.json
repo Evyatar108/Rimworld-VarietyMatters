@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "operationId": "release-closeout-20261125-redux-deferred-reports",
+  "fingerprint": "5addae6e172d5462e74bf3cb887d3aa560edec0fcec8e467d856943111e22b3b",
+  "epoch": 41,
+  "caller": {
+    "host": "copilot",
+    "sessionId": "018e5e55-71fb-4b8c-9175-2ef3a775232c",
+    "deviceId": "06d37bb5b03da58b59f54e6f"
+  },
+  "entries": [
+    {
+      "id": "248be703-ac9b-4a9c-bd4d-4103966dc855",
+      "at": "2026-11-26T01:13:30.642Z",
+      "host": "copilot",
+      "sessionId": "018e5e55-71fb-4b8c-9175-2ef3a775232c",
+      "deviceId": "06d37bb5b03da58b59f54e6f",
+      "verb": "update-task",
+      "taskId": "redux-deferred-reports",
+      "outcome": "updated"
+    }
+  ],
+  "effects": {
+    "changedFiles": [
+      ".tasks-board/tasks/redux-deferred-reports--0c40d407930b.json"
+    ],
+    "taskRevisions": {
+      "redux-deferred-reports": "b60cd0e67d5198893d1429892f1bcbe3fe9de60d9b399f9cc256f482246953af"
+    }
+  }
+}
