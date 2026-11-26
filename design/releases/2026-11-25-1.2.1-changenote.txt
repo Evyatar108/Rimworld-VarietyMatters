@@ -1,0 +1,5 @@
+1.2.1 hotfix
+- Fixed errors while the game loads and during play when another mod adds a humanlike race with no owning mod. Thanks to Aeside for the report and the fix.
+- The compatibility patches for Vanilla Plants Expanded + Vanilla Fishing Expanded and for Coffee and Tea + Blueberries now load on RimWorld 1.6 when those mods are active.
+- Marked as incompatible with Variety Matters 2: use one or the other, not both.
+Saves are unaffected; update any time.
