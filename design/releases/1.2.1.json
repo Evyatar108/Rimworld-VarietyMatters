@@ -274,13 +274,15 @@
  },
  "first_upload": false,
  "folder": "D:\\MyRimworldMods\\VarietyMatters-wt-reduxfix\\raw\\reduxfix\\stage\\1.2.1",
- "frozen": "2026-11-25T23:46:31+00:00",
- "test_report": null,
+ "frozen": "2026-11-26T00:13:15+00:00",
+ "test_report": {
+  "path": "D:\\MyRimworldMods\\ModWorkspace\\evidence\\2026-11-25\\redux-pm-btm-releases\\lane-REDUXFIX-report.md",
+  "sha256": "d6eaf2fc3e8e9e0ea70ad5a4986795feb29fea9809ca9864f08bc8404a314e57"
+ },
  "version": "1.2.1",
  "warnings": [
   "About\\Preview.png PNG header size is (845, 563); expected about 16:9 and at least 640 wide (640x358, 1280x720): Steam's preview frame and the mod list add black bands to any other shape",
   "no About\\ModIcon.png; the mod list uses a 64x64 icon",
-  "About/Preview-old.png: players download this; not a standard About file",
-  "UNVERIFIED: no test report bound to this candidate"
+  "About/Preview-old.png: players download this; not a standard About file"
  ]
 }
