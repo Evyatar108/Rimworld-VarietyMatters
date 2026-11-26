@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "taskKey": "a093687e-38d4-4534-854f-3f5b8a16450f",
+  "boardId": "main",
+  "task": {
+    "id": "followup-feedback-watch-variety-matters-redux-20261125-variety-matters-redu-d899c2",
+    "title": "Watch feedback after Variety Matters Redux 1.2.1 hotfix uploaded 2026-11-26 01:49 UTC (Workshop 3044059819, manifest des",
+    "description": "After Variety Matters Redux 1.2.1 hotfix uploaded 2026-11-26 01:49 UTC (Workshop 3044059819, manifest design\\releases\\1.2.1.json, frozen digest 6172cd15; ownerless-race crash fix, Mods patches on 1.6, VM2 incompatible): run `python tools\\feedback_sweep.py sweep --github-only` from the hub daily for three days and a full sweep on the third day; triage per FEEDBACK.md and file new errors as bug tasks. Complete this task when the full sweep is triaged.\n\nRecorded 2026-11-25 by tools\\followup.py in the hub (rule record-due-followups). Due 2026-11-28. This task grants no deploy, push, Workshop upload or public reply.",
+    "stage": "backlog",
+    "lifecycle": "active",
+    "dependsOn": [],
+    "tags": [
+      "follow-up",
+      "feedback-watch"
+    ],
+    "targetDate": "2026-11-28",
+    "writablePaths": [],
+    "actions": [],
+    "lastTouchedBy": {
+      "sessionId": "018e5e55-71fb-4b8c-9175-2ef3a775232c",
+      "host": "copilot",
+      "at": "2026-11-26T01:50:39.127Z"
+    },
+    "stageEntry": {
+      "stage": "backlog",
+      "at": "2026-11-26T01:50:39.127Z",
+      "touch": {
+        "lastTouchedBy": "2026-11-26T01:50:39.127Z"
+      }
+    }
+  }
+}
