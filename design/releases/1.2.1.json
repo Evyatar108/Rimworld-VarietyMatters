@@ -1,0 +1,288 @@
+{
+ "commit": "0294ffa7bb6614ab4c75f1aad931f3a5ef72f29d",
+ "digest": "6172cd158d93ef213c7d6e33e44e36345097af7491762ad2170f24dfbdccca3b",
+ "facts": {
+  "expectedWorkshopId": "3044059819",
+  "inventoryMatches": [
+   {
+    "name": "Variety Matters Redux",
+    "workshop_id": "3044059819"
+   }
+  ],
+  "loadAfter": [
+   "Mlie.XNDTinyTweaks"
+  ],
+  "loadBefore": [],
+  "modDependencies": [
+   "brrainz.harmony"
+  ],
+  "name": "Variety Matters Redux",
+  "packageId": "Evyatar108.VarietyMattersImprovedRedux",
+  "previewBytes": 858120,
+  "previewDimensions": [
+   845,
+   563
+  ],
+  "processNotes": {
+   "block": 0,
+   "warn": 0
+  },
+  "publishedFileId": "3044059819",
+  "resolvedLoadFolders": {
+   "1.4": [
+    {
+     "conditional": false,
+     "folder": "/"
+    },
+    {
+     "conditional": false,
+     "folder": "Common"
+    },
+    {
+     "conditional": false,
+     "folder": "1.4"
+    }
+   ],
+   "1.5": [
+    {
+     "conditional": false,
+     "folder": "/"
+    },
+    {
+     "conditional": false,
+     "folder": "Common"
+    },
+    {
+     "conditional": false,
+     "folder": "1.5"
+    }
+   ],
+   "1.6": [
+    {
+     "conditional": false,
+     "folder": "/"
+    },
+    {
+     "conditional": false,
+     "folder": "Common"
+    },
+    {
+     "conditional": true,
+     "folder": "Mods\\Vanilla Plants + Fishing"
+    },
+    {
+     "conditional": true,
+     "folder": "Mods\\SYR Coffee + Blueberries"
+    },
+    {
+     "conditional": false,
+     "folder": "1.6"
+    }
+   ]
+  },
+  "supportedVersions": [
+   "1.4",
+   "1.5",
+   "1.6"
+  ]
+ },
+ "files": {
+  "1.4/Assemblies/VarietyMatters.dll": {
+   "sha256": "4c2693395fbaae34166d2e44e9da66e81ce05fdea9801bbda9e66f92bcf2bdcc",
+   "size": 89600
+  },
+  "1.4/Defs/Needs.xml": {
+   "sha256": "257e3a8e157f05ca558f6790c6e5bbc7fcbaba904d96757f74215545dd63dde5",
+   "size": 740
+  },
+  "1.4/Defs/Thoughts_Memory_Eating.xml": {
+   "sha256": "12676faaeb1f9314afa2548c71f61c14499b80785ef740d3aec9d8cd4ecf3647",
+   "size": 381
+  },
+  "1.4/Defs/Thoughts_Situation_Needs.xml": {
+   "sha256": "078816d707257eda313b9f1fc38fa839bb3b01d0d01bee71db08a8a5720c605f",
+   "size": 2903
+  },
+  "1.4/Defs/UpdateDefs/UpdateFeatures": {
+   "sha256": "e00a47d02e1f121c3c79cc684df20c10376443141acbd9efdb1e11d4366a082e",
+   "size": 1201
+  },
+  "1.4/Patches/ModPatch_RimCuisine.xml": {
+   "sha256": "6429ded27c870bb4ee4283e44c0178988fac534358ee3212af299e5dc587bc28",
+   "size": 2847
+  },
+  "1.4/Patches/Patch_CompVariety.xml": {
+   "sha256": "d970b06e4936b07d56890973fb7a561401c232c929c78054845e808b9e6002bf",
+   "size": 2362
+  },
+  "1.4/Patches/Patch_TraitDef.xml": {
+   "sha256": "970b9606617e61066ee1b026ae9f8ddf538ffb362bb29357047096b4b8841db1",
+   "size": 323
+  },
+  "1.4/Patches/PatchingInfo.txt": {
+   "sha256": "76ba35b90171de8df28422b2cd02f57a389fa46f6dfd7e8ad61831ad6c971486",
+   "size": 1317
+  },
+  "1.4/Patches/Path_VCE.xml": {
+   "sha256": "4e0e69de462e155efc02d93d6d20bd3ab29379bbbc3abec9fee7a0627536158c",
+   "size": 4100
+  },
+  "1.4/Patches/PostModPatch_CuproDrinks.xml": {
+   "sha256": "55c69b1dbd3f61eb14c3ea4558f466dcd1aee5d70ac48d774f351c802352f0eb",
+   "size": 894
+  },
+  "1.4/Patches/PostModPatch_RimCuisine.xml": {
+   "sha256": "8fa201625737be2f55e33afe257c78a760692fb27f59ee8313b777b8dbf94bb6",
+   "size": 887
+  },
+  "1.5/Assemblies/VarietyMatters.dll": {
+   "sha256": "4c2693395fbaae34166d2e44e9da66e81ce05fdea9801bbda9e66f92bcf2bdcc",
+   "size": 89600
+  },
+  "1.5/Defs/Needs.xml": {
+   "sha256": "257e3a8e157f05ca558f6790c6e5bbc7fcbaba904d96757f74215545dd63dde5",
+   "size": 740
+  },
+  "1.5/Defs/Thoughts_Memory_Eating.xml": {
+   "sha256": "12676faaeb1f9314afa2548c71f61c14499b80785ef740d3aec9d8cd4ecf3647",
+   "size": 381
+  },
+  "1.5/Defs/Thoughts_Situation_Needs.xml": {
+   "sha256": "078816d707257eda313b9f1fc38fa839bb3b01d0d01bee71db08a8a5720c605f",
+   "size": 2903
+  },
+  "1.5/Defs/UpdateDefs/UpdateFeatures": {
+   "sha256": "e00a47d02e1f121c3c79cc684df20c10376443141acbd9efdb1e11d4366a082e",
+   "size": 1201
+  },
+  "1.5/Patches/ModPatch_RimCuisine.xml": {
+   "sha256": "6429ded27c870bb4ee4283e44c0178988fac534358ee3212af299e5dc587bc28",
+   "size": 2847
+  },
+  "1.5/Patches/Patch_CompVariety.xml": {
+   "sha256": "d970b06e4936b07d56890973fb7a561401c232c929c78054845e808b9e6002bf",
+   "size": 2362
+  },
+  "1.5/Patches/Patch_TraitDef.xml": {
+   "sha256": "970b9606617e61066ee1b026ae9f8ddf538ffb362bb29357047096b4b8841db1",
+   "size": 323
+  },
+  "1.5/Patches/PatchingInfo.txt": {
+   "sha256": "76ba35b90171de8df28422b2cd02f57a389fa46f6dfd7e8ad61831ad6c971486",
+   "size": 1317
+  },
+  "1.5/Patches/Path_VCE.xml": {
+   "sha256": "4e0e69de462e155efc02d93d6d20bd3ab29379bbbc3abec9fee7a0627536158c",
+   "size": 4100
+  },
+  "1.5/Patches/PostModPatch_CuproDrinks.xml": {
+   "sha256": "55c69b1dbd3f61eb14c3ea4558f466dcd1aee5d70ac48d774f351c802352f0eb",
+   "size": 894
+  },
+  "1.5/Patches/PostModPatch_RimCuisine.xml": {
+   "sha256": "8fa201625737be2f55e33afe257c78a760692fb27f59ee8313b777b8dbf94bb6",
+   "size": 887
+  },
+  "1.6/Assemblies/VarietyMatters.dll": {
+   "sha256": "4c2693395fbaae34166d2e44e9da66e81ce05fdea9801bbda9e66f92bcf2bdcc",
+   "size": 89600
+  },
+  "1.6/Defs/Needs.xml": {
+   "sha256": "257e3a8e157f05ca558f6790c6e5bbc7fcbaba904d96757f74215545dd63dde5",
+   "size": 740
+  },
+  "1.6/Defs/Thoughts_Memory_Eating.xml": {
+   "sha256": "12676faaeb1f9314afa2548c71f61c14499b80785ef740d3aec9d8cd4ecf3647",
+   "size": 381
+  },
+  "1.6/Defs/Thoughts_Situation_Needs.xml": {
+   "sha256": "078816d707257eda313b9f1fc38fa839bb3b01d0d01bee71db08a8a5720c605f",
+   "size": 2903
+  },
+  "1.6/Defs/UpdateDefs/UpdateFeatures": {
+   "sha256": "e00a47d02e1f121c3c79cc684df20c10376443141acbd9efdb1e11d4366a082e",
+   "size": 1201
+  },
+  "1.6/Patches/ModPatch_RimCuisine.xml": {
+   "sha256": "6429ded27c870bb4ee4283e44c0178988fac534358ee3212af299e5dc587bc28",
+   "size": 2847
+  },
+  "1.6/Patches/Patch_CompVariety.xml": {
+   "sha256": "d970b06e4936b07d56890973fb7a561401c232c929c78054845e808b9e6002bf",
+   "size": 2362
+  },
+  "1.6/Patches/Patch_TraitDef.xml": {
+   "sha256": "970b9606617e61066ee1b026ae9f8ddf538ffb362bb29357047096b4b8841db1",
+   "size": 323
+  },
+  "1.6/Patches/PatchingInfo.txt": {
+   "sha256": "76ba35b90171de8df28422b2cd02f57a389fa46f6dfd7e8ad61831ad6c971486",
+   "size": 1317
+  },
+  "1.6/Patches/Path_VCE.xml": {
+   "sha256": "4e0e69de462e155efc02d93d6d20bd3ab29379bbbc3abec9fee7a0627536158c",
+   "size": 4100
+  },
+  "1.6/Patches/PostModPatch_CuproDrinks.xml": {
+   "sha256": "55c69b1dbd3f61eb14c3ea4558f466dcd1aee5d70ac48d774f351c802352f0eb",
+   "size": 894
+  },
+  "1.6/Patches/PostModPatch_RimCuisine.xml": {
+   "sha256": "8fa201625737be2f55e33afe257c78a760692fb27f59ee8313b777b8dbf94bb6",
+   "size": 887
+  },
+  "About/About.xml": {
+   "sha256": "d732d2c8c369c158140a34b2ce2dd86ba90750f8bd929a48b9c846c51c2ffd30",
+   "size": 1240
+  },
+  "About/Preview-old.png": {
+   "sha256": "5222c6aba639a3727d25684ccb8db5fe27d04e6dc6c1fd4572054b18ee8b4359",
+   "size": 35083
+  },
+  "About/Preview.png": {
+   "sha256": "479d492850c522c4aa42540235ac5e26b0260a15f97b1ed8cfcd98a4d7d1d1ee",
+   "size": 858120
+  },
+  "About/PublishedFileId.txt": {
+   "sha256": "45fac82d506bc47b5d0f5988ffcdd929935a0fe0dffa80f21124a22b571c2ba1",
+   "size": 10
+  },
+  "Common/Languages/French/DefInjected/NeedDef/Needs.xml": {
+   "sha256": "7732cffb7cb9677fc0cc862c088a90de7c505f5142d8e24b2b8d8218717912fc",
+   "size": 407
+  },
+  "Common/Languages/French/DefInjected/ThoughtDef/Thoughts_Memory_Eating.xml": {
+   "sha256": "3927aba0a028f67c27f7779e070193fd70f64c70256bde6a9ff12482a18a3bbe",
+   "size": 314
+  },
+  "Common/Languages/French/DefInjected/ThoughtDef/Thoughts_Situation_Needs.xml": {
+   "sha256": "f15ffc86ae68b51ca32e8147e025e2404c92bbdf6610f4892e317e89777a0966",
+   "size": 1743
+  },
+  "LoadFolders.xml": {
+   "sha256": "045b17a4e7954136078d7fb8b19503403b8237906a549e8d56a64374cc49152b",
+   "size": 555
+  },
+  "Mods/SYR Coffee + Blueberries/Patches/ModPatch_SYR_Coffee.xml": {
+   "sha256": "a869255af0e6284da344ec367e04b652ebf2d8b297d71fb1ef33a338d201eb9b",
+   "size": 780
+  },
+  "Mods/Vanilla Plants + Fishing/Patches/VanillaPlants_Variety.xml": {
+   "sha256": "b57189842aa001fab7b852260e94900043792252fbb615f0377f0f3ec0737bed",
+   "size": 301
+  }
+ },
+ "first_upload": false,
+ "folder": "D:\\MyRimworldMods\\VarietyMatters-wt-reduxfix\\raw\\reduxfix\\stage\\1.2.1",
+ "frozen": "2026-11-26T00:13:15+00:00",
+ "test_report": {
+  "path": "D:\\MyRimworldMods\\ModWorkspace\\evidence\\2026-11-25\\redux-pm-btm-releases\\lane-REDUXFIX-report.md",
+  "sha256": "d6eaf2fc3e8e9e0ea70ad5a4986795feb29fea9809ca9864f08bc8404a314e57"
+ },
+ "version": "1.2.1",
+ "warnings": [
+  "About\\Preview.png PNG header size is (845, 563); expected about 16:9 and at least 640 wide (640x358, 1280x720): Steam's preview frame and the mod list add black bands to any other shape",
+  "no About\\ModIcon.png; the mod list uses a 64x64 icon",
+  "About/Preview-old.png: players download this; not a standard About file"
+ ]
+}
